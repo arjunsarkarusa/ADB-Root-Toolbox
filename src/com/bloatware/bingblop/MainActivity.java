@@ -2868,7 +2868,7 @@ public class MainActivity extends Activity {
                             };
                             if (retried == null) {
                                 PackageInfo me = pm.getPackageInfo(getPackageName(), 0);
-                                o.self = new UpdateChecker.App(getPackageName(), "ADB/Root Toolbox", currentVersionName(), versionCodeOf(me), null, false, false, false);
+                                o.self = new UpdateChecker.App(getPackageName(), "ArJuN Sarkar", currentVersionName(), versionCodeOf(me), null, false, false, false);
                             }
                             UpdateChecker checker = new UpdateChecker(UpdateManager.netHttp(5000, 8000), UpdateChecker.SYSTEM_CLOCK, updateCache());
                             updateCheckRun = checker;
@@ -12766,7 +12766,7 @@ public class MainActivity extends Activity {
             };
             try {
                 checkTermuxReady();
-                TermuxBridge.run(MainActivity.this, "echo adbmgr-ok", true, "ADB/Root Toolbox check", new TermuxLink.Callback() {
+                TermuxBridge.run(MainActivity.this, "echo adbmgr-ok", true, "ArJuN Sarkar check", new TermuxLink.Callback() {
                     @Override
                     public void onResult(TermuxLink.Result r) {
                         if (!answered.compareAndSet(false, true)) return;
@@ -13110,9 +13110,9 @@ public class MainActivity extends Activity {
             java.util.LinkedHashMap<String, String> f = SelfTest.facts();
             try {
                 PackageInfo pi = getPackageManager().getPackageInfo(getPackageName(), 0);
-                f.put("App", "ADB Application Manager Pro " + pi.versionName + " (" + versionCodeOf(pi) + ")");
+                f.put("App", "ArJuN Sarkar " + pi.versionName + " (" + versionCodeOf(pi) + ")");
             } catch (Exception e) {
-                f.put("App", "ADB Application Manager Pro");
+                f.put("App", "ArJuN Sarkar");
             }
             f.put("Android", Build.VERSION.RELEASE + " (API " + Build.VERSION.SDK_INT + ")" + (Build.VERSION.SDK_INT >= 23 && Build.VERSION.SECURITY_PATCH != null ? ", patch " + Build.VERSION.SECURITY_PATCH : ""));
             f.put("Phone", Build.MANUFACTURER + " " + Build.MODEL);
@@ -16876,7 +16876,7 @@ public class MainActivity extends Activity {
                         @Override public String read() { return logcatImpl(lv, flt, 5000, app); }
                     }, 2000, 25L * 1024 * 1024);
                     java.util.ArrayList<String> head = new java.util.ArrayList<String>();
-                    head.add("ADB/Root Toolbox - log recording");
+                    head.add("ArJuN Sarkar - log recording");
                     head.add("Started: " + new java.util.Date());
                     head.add("Android " + Build.VERSION.RELEASE + " / " + Build.MANUFACTURER + " " + Build.MODEL);
                     head.add("Level: " + lv + " and above");
@@ -21248,7 +21248,7 @@ public class MainActivity extends Activity {
                     try {
                         ClipboardManager cm = (ClipboardManager) getSystemService(Context.CLIPBOARD_SERVICE);
                         if (cm != null) {
-                            cm.setPrimaryClip(ClipData.newPlainText("ADB/Root Toolbox", text));
+                            cm.setPrimaryClip(ClipData.newPlainText("ArJuN Sarkar", text));
                             Toast.makeText(MainActivity.this, "Copied to clipboard", Toast.LENGTH_SHORT).show();
                         }
                     } catch (Exception e) {

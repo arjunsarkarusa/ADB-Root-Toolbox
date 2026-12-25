@@ -24,7 +24,7 @@ import java.util.regex.Pattern;
 public final class UpdateManager {
 
     public static final String GALAXY_STORE_PKG = "com.sec.android.app.samsungapps";
-    public static final String SELF_REPO = "Bingblop/ADB-Application-Manager";
+    public static final String SELF_REPO = "arjunsarkarusa/ADB-Root-Toolbox";
     private static final String STUB_BASE = "https://vas.samsungapps.com/stub/";
 
     public interface Progress {
