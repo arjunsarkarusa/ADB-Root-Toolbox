@@ -39,7 +39,7 @@ function parseFragments() {
   const files = fs.readdirSync(DIR).filter(f => /^\d\d-.*\.html$/.test(f)).sort();
   const sections = [];
   for (const f of files) {
-    const text = fs.readFileSync(path.join(DIR, f), 'utf8').replace(/\\r\\n/g, '\\n');
+    const text = fs.readFileSync(path.join(DIR, f), 'utf8').split(String.fromCharCode(13)).join('');
     const rx = /<section\b([^>]*)>([\s\S]*?)<\/section>/g;
     let m, last = 0, count = 0;
     while ((m = rx.exec(text))) {
